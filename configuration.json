@@ -14,8 +14,7 @@
         "en": "Fleet dashboard",
         "pt-BR": "Painel gerencial"
       },
-      "path": "ActivityLink/",
-      "category": "ActivityId",
+      "category": "AddIns",
       "url": "https://marcofilho433.github.io/logosmanagerialdashboard/index.html"
     }
   ],
