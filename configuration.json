@@ -1,7 +1,7 @@
 {
   "name": "LogosManagerialDashboard",
   "supportEmail": "marco.rodrigues@global5.com.br",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "defaultLanguage": "pt-BR",
   "items": [
     {
@@ -16,7 +16,7 @@
       },
       "path": "ActivityLink/",
       "category": "ActivityId",
-      "url": "https://marcofilho433.github.io/logosmanagerialdashboard/index.html?v=1.0.1"
+      "url": "https://marcofilho433.github.io/logosmanagerialdashboard/index.html?v=1.0.2"
     }
   ],
   "files": {}
