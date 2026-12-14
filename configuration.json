@@ -1,7 +1,7 @@
 {
   "name": "LogosManagerialDashboard",
   "supportEmail": "marco.rodrigues@global5.com.br",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "defaultLanguage": "pt-BR",
   "items": [
     {
@@ -14,8 +14,9 @@
         "en": "Fleet dashboard",
         "pt-BR": "Painel gerencial"
       },
-      "category": "AddIns",
-      "url": "https://marcofilho433.github.io/logosmanagerialdashboard/index.html"
+      "path": "ActivityLink/",
+      "category": "ActivityId",
+      "url": "https://marcofilho433.github.io/logosmanagerialdashboard/index.html?v=1.0.1"
     }
   ],
   "files": {}
